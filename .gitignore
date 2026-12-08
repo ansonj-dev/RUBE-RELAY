@@ -5,3 +5,8 @@ dist
 banners/frames/
 tests/e2e/screenshots/
 tests/harness/**/screenshots/
+
+# Raw screen recordings (MP4 copies are committed)
+record/*.webm
+record/_raw/
+record/_peek/
