@@ -1,0 +1,7 @@
+node_modules
+.DS_Store
+dist
+.env
+banners/frames/
+tests/e2e/screenshots/
+tests/harness/**/screenshots/

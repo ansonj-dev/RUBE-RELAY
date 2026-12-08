@@ -1,0 +1,12 @@
+{
+  "extends": "../../../tools/tsconfig.base.json",
+  "compilerOptions": {
+    "composite": false,
+    "noEmit": true,
+    "customConditions": ["browser"],
+    "strictPropertyInitialization": false,
+    "types": ["vite/client"]
+  },
+  "include": ["./*.ts", "../../../src/client/**/*.ts", "../../../src/shared/**/*.ts"],
+  "exclude": ["./vite.config.ts", "./shoot.ts", "./shoot-splash.ts", "../../../src/**/*.test.ts"]
+}

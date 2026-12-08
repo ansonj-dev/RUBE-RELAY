@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>Rube Relay — Build • Share • Solve</title>
+  </head>
+  <body class="rr-splash">
+    <main class="rr-splash-main" id="splash">
+      <div class="rr-splash-grid" aria-hidden="true"></div>
+      <div class="rr-splash-sketch" id="splash-sketch" aria-hidden="true"></div>
+      <div class="rr-splash-floaters" aria-hidden="true">
+        <svg class="rr-fl rr-fl--g1" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="#9cc4ff" stroke-width="6" stroke-dasharray="4.4 3.2" /><circle cx="20" cy="20" r="8" fill="none" stroke="#9cc4ff" stroke-width="2" /></svg>
+        <svg class="rr-fl rr-fl--g2" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="#9cc4ff" stroke-width="6" stroke-dasharray="4.4 3.2" /><circle cx="20" cy="20" r="5" fill="none" stroke="#9cc4ff" stroke-width="2" /></svg>
+        <svg class="rr-fl rr-fl--s1" viewBox="0 0 20 20"><path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2Z" fill="#fff3b8" /></svg>
+        <svg class="rr-fl rr-fl--s2" viewBox="0 0 20 20"><path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2Z" fill="#bfe8ff" /></svg>
+      </div>
+      <!-- Decorative looping machine: ledge → plank → bumper → basket (150×130 unit frame). -->
+      <div class="rr-vig" aria-hidden="true">
+        <svg class="rr-vig-scene" viewBox="0 0 150 130">
+          <defs>
+            <linearGradient id="rrVgWood" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F0B65E" />
+              <stop offset=".75" stop-color="#C98232" />
+            </linearGradient>
+          </defs>
+          <g fill="rgba(4,18,58,.38)">
+            <rect x="1.5" y="24.5" width="46" height="10" rx="2.5" />
+            <rect x="1.5" y="2.5" width="64.6" height="8" rx="2.5" transform="translate(40 46) rotate(21.8)" />
+          </g>
+          <path d="M5 32h10l-10 11Z" fill="#9aa6b8" stroke="#1B2233" stroke-width="1.2" stroke-linejoin="round" />
+          <rect x="0" y="22" width="46" height="10" rx="2.5" fill="url(#rrVgWood)" stroke="#7A4317" stroke-width="1.4" />
+          <path d="M3 24.6h40" stroke="#ffe0a3" stroke-width="1" opacity=".55" />
+          <circle cx="40" cy="27" r="1.8" fill="#5b3412" />
+          <g transform="translate(40 46) rotate(21.8)">
+            <rect x="0" y="0" width="64.6" height="8" rx="2.5" fill="url(#rrVgWood)" stroke="#7A4317" stroke-width="1.4" />
+            <path d="M3 1.8h58" stroke="#ffe0a3" stroke-width="1" opacity=".55" />
+            <circle cx="32.3" cy="4" r="2.6" fill="#cfd8e6" stroke="#1B2233" stroke-width="1" />
+          </g>
+        </svg>
+        <div class="rr-vig-basket rr-vig-basket--back">
+          <svg viewBox="0 0 36 30"><path d="M1.5 3h33l-3 25.5h-27Z" fill="#6b2f04" opacity=".5" /></svg>
+        </div>
+        <div class="rr-vig-ball">
+          <svg viewBox="0 0 16 16">
+            <defs>
+              <radialGradient id="rrVgBall" cx=".35" cy=".3" r=".8">
+                <stop offset="0" stop-color="#ff9aa0" />
+                <stop offset=".35" stop-color="#f0444d" />
+                <stop offset="1" stop-color="#9c0f1a" />
+              </radialGradient>
+            </defs>
+            <circle cx="8" cy="8" r="7.2" fill="url(#rrVgBall)" stroke="#1B2233" stroke-width="1.2" />
+            <ellipse cx="5.6" cy="5" rx="2.2" ry="1.4" fill="#fff" opacity=".85" />
+          </svg>
+        </div>
+        <div class="rr-vig-basket">
+          <svg viewBox="0 0 36 30">
+            <g fill="none" stroke="#1B2233" stroke-width="3" stroke-linecap="round">
+              <path d="M2.5 4l3 24h25l3-24" />
+              <path d="M12 5v22M18 5v22M24 5v22M4 16h28" stroke-width="2.4" />
+            </g>
+            <g fill="none" stroke="#FFA928" stroke-width="1.6" stroke-linecap="round">
+              <path d="M2.5 4l3 24h25l3-24" />
+              <path d="M12 5v22M18 5v22M24 5v22M4 16h28" stroke-width="1.1" />
+            </g>
+            <rect x="0.8" y="1" width="34.4" height="4.4" rx="2.2" fill="#FFA928" stroke="#1B2233" stroke-width="1.2" />
+            <path d="M3 2.4h30" stroke="#ffe0a3" stroke-width=".9" opacity=".8" />
+          </svg>
+        </div>
+        <div class="rr-vig-bumper">
+          <svg viewBox="0 0 20 28">
+            <defs>
+              <linearGradient id="rrVgCap" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#FF8A8A" />
+                <stop offset=".45" stop-color="#F0444D" />
+                <stop offset="1" stop-color="#B51F2A" />
+              </linearGradient>
+            </defs>
+            <rect x="2" y="22.5" width="16" height="5" rx="1.6" fill="#323a4a" stroke="#1B2233" stroke-width="1" />
+            <path d="M6 22.5l8-2.5-8-2.5 8-2.5-8-2.5 8-2.5" fill="none" stroke="#E5EBF2" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M1.5 10.5Q1.5 .8 10 .8t8.5 9.7Z" fill="url(#rrVgCap)" stroke="#7d121b" stroke-width="1.3" />
+            <ellipse cx="7.4" cy="3.6" rx="3.2" ry="1.2" fill="#fff" opacity=".75" />
+          </svg>
+        </div>
+        <span class="rr-vig-flash"></span>
+        <svg class="rr-vig-spark rr-vig-spark--1" viewBox="0 0 20 20"><path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2Z" fill="#fff3b8" /></svg>
+        <svg class="rr-vig-spark rr-vig-spark--2" viewBox="0 0 20 20"><path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2Z" fill="#fff" /></svg>
+        <svg class="rr-vig-spark rr-vig-spark--3" viewBox="0 0 20 20"><path d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2Z" fill="#48e4d2" /></svg>
+      </div>
+      <div class="rr-splash-brand" id="splash-brand"></div>
+      <p class="rr-splash-ribbon">Build • Share • Solve</p>
+      <p class="rr-splash-line">Build a machine. Get the ball into the basket.</p>
+      <p class="rr-splash-title" id="splash-title">Today’s challenge</p>
+      <div class="rr-splash-cta">
+        <button class="rr-splash-play" id="splash-play" type="button">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+            <path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5Z" fill="currentColor" />
+          </svg>
+          <span>Play</span>
+        </button>
+      </div>
+      <button class="rr-splash-music" id="splash-music" type="button" aria-pressed="false" aria-label="Play music">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <path d="M3 9.5h3.5L11 5.5v13l-4.5-4H3Z" fill="currentColor" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+          <path class="rr-mus-x" d="M15 9.5l5 5m0-5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <span class="rr-mus-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+    </main>
+    <script type="module" src="./splash.ts"></script>
+  </body>
+</html>

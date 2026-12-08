@@ -1,0 +1,90 @@
+{
+  "section": "F",
+  "checks": [
+    {
+      "name": "Build tab shows editor panel",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "Run button says Test Run in build mode",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "publish validation summary before fixing",
+      "pass": true,
+      "evidence": "Fix these before publishingYour machine isn’t ready yet:Title: title needs at least 3 charactersBack to editor"
+    },
+    {
+      "name": "inventory stepper updates",
+      "pass": true,
+      "evidence": "Ramp4Lever0Bumper1Fan1Gear0Conveyor0Magnet0Crate0"
+    },
+    {
+      "name": "start ramp selectable in build mode",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "basket moved by keyboard",
+      "pass": true,
+      "evidence": "Basket x=380"
+    },
+    {
+      "name": "parts placed (crate added, start ramp gone)",
+      "pass": true,
+      "evidence": "[\"ball\",\"basket\",\"crate\"]"
+    },
+    {
+      "name": "unsaved status shown",
+      "pass": true,
+      "evidence": "Unsaved changes · autosaved on this device"
+    },
+    {
+      "name": "Test Run gives feedback toast",
+      "pass": true,
+      "evidence": "Test run: The ball got stuck and stopped moving."
+    },
+    {
+      "name": "Save Draft succeeds",
+      "pass": true,
+      "evidence": "draftId=d-4c0ac60d4acf4225"
+    },
+    {
+      "name": "after wiping local copy, editor is a fresh machine",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "My Drafts lists the draft",
+      "pass": true,
+      "evidence": "Alice Ramp Drop, Alice Ramp Drop"
+    },
+    {
+      "name": "draft loads intact (components identical)",
+      "pass": true,
+      "evidence": "3 components"
+    },
+    {
+      "name": "draft meta intact",
+      "pass": true,
+      "evidence": "Alice Ramp Drop | Catch the falling ball band/b send it home. | medium | {\"ramp\":4,\"bumper\":1,\"fan\":1}"
+    },
+    {
+      "name": "leaving editor with unsaved changes warns",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "verification run that fails does not publish",
+      "pass": true,
+      "evidence": "Not solved yetThe ball got stuck and stopped moving. Adjust your parts and try again — you must solve your machine to pu"
+    },
+    {
+      "name": "build flow",
+      "pass": false,
+      "evidence": "threw: page.waitForSelector: Timeout 30000ms exceeded."
+    }
+  ]
+}

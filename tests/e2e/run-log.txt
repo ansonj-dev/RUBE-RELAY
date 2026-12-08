@@ -1,0 +1,178 @@
+
+=== first-session.mjs
+daily daily-2026-12-06 Opposites Attract {"magnet":1,"ramp":1}
+PASS [B] tutorial tour appears on first visit ΓÇö 1 / 5 Welcome to Rube Relay!
+PASS [B] tutorial dismissed
+PASS [B] daily title shown ΓÇö Opposites Attract
+PASS [B] stage kind says TodayΓÇÖs Challenge
+PASS [B] Run visible
+PASS [B] palette visible ΓÇö 9 tiles
+PASS [B] objective/description reachable (Daily tab shows description) ΓÇö The ball rolls off the shelf and lands just short. Hang a magnet over the basket to pull it in.
+PASS [B] tutorial stays dismissed after reload
+PASS [C] palette click arms part (aria-pressed) ΓÇö aria-pressed=true
+PASS [C] aria-live announces armed part ΓÇö Ramp selected. Tap or click the grid to place it.
+PASS [C] tap places ramp at clicked point ΓÇö [{"id":"p1","type":"ramp","x":0.83333,"y":0.22222,"rotation":0}]
+PASS [C] aria-live updates on placement ΓÇö Ramp placed
+PASS [C] undo/redo buttons ΓÇö after undo 0, after redo 1
+PASS [C] undo/redo keyboard (Ctrl+Z / Ctrl+Shift+Z) ΓÇö after Ctrl+Z 0, after Ctrl+Shift+Z 1
+PASS [C] drag moves a placed part ΓÇö {"id":"p1","type":"ramp","x":0.79167,"y":0.28889,"rotation":0}
+PASS [C] selecting shows part tools ΓÇö Ramp
+PASS [C] rotate via buttons and R / Shift+R (15┬░ steps) ΓÇö 15,30,15,0
+PASS [C] resize via Longer/Shorter buttons ΓÇö 220,200
+PASS [C] flip hidden for ramp
+PASS [C] arrow key nudges 10 units ΓÇö 0.79167ΓåÆ0.78334
+PASS [C] delete via button and Delete key ΓÇö 0,0, restored 1
+PASS [C] drag from palette onto board places part ΓÇö {"id":"p2","type":"magnet","x":0.83333,"y":0.66667,"rotation":0}
+PASS [C] flip via F key and Flip button ΓÇö attractΓåÆrepelΓåÆattract
+PASS [C] used-up part tile disabled with count ΓÇö Ramp, 0 of 1 left
+PASS [C] unavailable part disabled ΓÇö Bumper, not available in this challenge
+PASS [C] budget text ΓÇö Parts left 0 / 2
+PASS [C] placing over another part is rejected with message ΓÇö Overlaps the ramp
+PASS [C] Run shows result overlay ΓÇö So close! 
+PASS [C] Reset restores pre-run parts exactly ΓÇö [{"id":"p1","type":"ramp","x":0.79167,"y":0.28889,"rotation":0,"config":{"length":200}}]
+PASS [C] result hidden after reset
+PASS [C] palette locked after run finished (until reset) ΓÇö magnet tile disabled during finished state: true
+PASS [C] Fast toggles aria-pressed ΓÇö true/false
+PASS [C] outcome identical with Fast on/off ΓÇö off: "So close!" | on: "So close!" (fast wall 6576ms)
+PASS [E] failure shows friendly reason ΓÇö So close!The ball got stuck and stopped moving. Tweak your parts and run it again.Attempt recorded. 2 attempts so far.Try againNext challeng
+PASS [E] Retry ("Try again") offered
+PASS [E] attempt recorded on server ΓÇö 1ΓåÆ2; "Attempt recorded. 2 attempts so far."
+PASS [D] solution part placed ΓÇö [{"id":"p4","type":"magnet","x":0.64167,"y":0.44444,"rotation":0}]
+PASS [D] success overlay ΓÇö Machine complete! 3.79s
+PASS [D] server-verified time ΓÇö Verified: 5.42s ┬╖ New personal best! ┬╖ Rank #1
+PASS [D] stats update in header (plays) ΓÇö By Rube RelayΓÇó3 playsBest 5.42s
+PASS [D] clear rate shown ("Cleared in X% of attempts") ΓÇö Cleared in 33% of attempts33% clear
+PASS [D] app bar "clears today" updates after a verified clear ΓÇö 0 machines1 clear today
+PASS [D] server stats show clear ΓÇö {"attempts":3,"clears":1,"players":1,"bestMs":5425}
+PASS [D] refresh keeps placed parts ΓÇö [{"id":"p4","type":"magnet","x":0.64167,"y":0.44444,"rotation":0}] Parts left 1 / 2
+PASS [B] no console errors / page errors during session ΓÇö none
+[B] 9/9 passed
+[C] 25/25 passed
+[D] 8/8 passed
+[E] 3/3 passed
+
+=== community.mjs
+PASS [F] Build tab shows editor panel
+PASS [F] Run button says Test Run in build mode
+PASS [F] publish validation summary before fixing ΓÇö Fix these before publishingYour machine isnΓÇÖt ready yet:Title: title needs at least 3 charactersBack to editor
+PASS [F] inventory stepper updates ΓÇö Ramp4Lever0Bumper1Fan1Gear0Conveyor0Magnet0Crate0
+PASS [F] start ramp selectable in build mode
+PASS [F] basket moved by keyboard ΓÇö Basket x=380
+PASS [F] parts placed (crate added, start ramp gone) ΓÇö ["ball","basket","crate"]
+PASS [F] unsaved status shown ΓÇö Unsaved changes ┬╖ autosaved on this device
+PASS [F] Test Run gives feedback toast ΓÇö Test run: The ball got stuck and stopped moving.
+PASS [F] Save Draft succeeds ΓÇö draftId=d-55d02f0f2df347ab
+PASS [F] after wiping local copy, editor is a fresh machine
+PASS [F] My Drafts lists the draft ΓÇö Alice Ramp Drop
+PASS [F] draft loads intact (components identical) ΓÇö 3 components
+PASS [F] draft meta intact ΓÇö Alice Ramp Drop | Catch the falling ball band/b send it home. | medium | {"ramp":4,"bumper":1,"fan":1}
+PASS [F] leaving editor with unsaved changes warns
+PASS [F] verification run that fails does not publish ΓÇö Not solved yetThe ball got stuck and stopped moving. Adjust your parts and try again ΓÇö you must solve your machine to pu
+PASS [F] publish succeeds after solving ΓÇö Machine published!
+PASS [F] Create Reddit post shows honest local error ΓÇö Reddit did not create the post, so nothing was published to the subreddit. Reddit posts can only be created inside a Devvit playtest.
+PASS [F] published challenge in New feed API ΓÇö c-d5eb76e2136549f0 by alice
+PASS [G] New feed shows aliceΓÇÖs machine with real creator ΓÇö Alice Ramp DropBy u/alice0 playsMedium
+PASS [G] bob loads identical blueprint ΓÇö 3 components
+PASS [G] description rendered as text (no HTML injection)
+PASS [G] bob failed attempt recorded ΓÇö Attempt recorded. 1 attempt so far.
+PASS [G] bob solves aliceΓÇÖs machine (server verified) ΓÇö 2.22s Verified: 2.24s ┬╖ New personal best! ┬╖ Rank #1
+PASS [G] bob solution persisted locally
+PASS [G] alice sees updated aggregate attempts ΓÇö Alice Ramp DropBy u/alice2 playsMedium50% clear
+PASS [G] TodayΓÇÖs fastest shows real rows (alice cleared daily) ΓÇö #1u/alice5.42s
+PASS [G] Most clears shows real rows ΓÇö #1u/alice1 clear#2u/bobYou1 clear
+PASS [G] Top creators credits alice after bobΓÇÖs clear ΓÇö #1u/alice1 play
+PASS [G] Daily countdown ticks ΓÇö 08:53:05 ΓåÆ 08:53:03
+PASS [H] bob: moderation button absent
+PASS [H] bob: feature API forbidden ΓÇö {"s":403,"b":{"error":{"code":"forbidden","message":"Only moderators can feature challenges."}}}
+PASS [H] mod: moderation button visible
+PASS [H] feature works (in Featured feed with star) ΓÇö Alice Ramp Drop by u/alice, Medium, 2 plays, 50% clear rate, featured
+PASS [H] hide removes it from all feeds ΓÇö 10,10,0
+PASS [H] after hide, mod view returns to daily
+PASS [H] hidden challenge not viewable by other users ΓÇö bob GET ΓåÆ 404
+PASS [I] app bar shows Logged out
+FAIL [I] logged out ΓÇö threw: page.waitForSelector: Timeout 30000ms exceeded.
+PASS [G] no unexpected console/page errors for alice ΓÇö http 503 POST /api/challenges/c-d5eb76e2136549f0/post || console: Failed to load resource: the server responded with a status of 503 (Service Unavailable)
+PASS [G] no unexpected console/page errors for bob ΓÇö http 403 POST /api/challenges/c-d5eb76e2136549f0/moderate || console: Failed to load resource: the server responded with a status of 403 (Forbidden) || http 404 GET /api/challenges/c-d5eb76e2136549f0 || console: Failed to load resource: the server responded with a status of 404 (Not Found)
+PASS [G] no unexpected console/page errors for mod ΓÇö none
+[F] 19/19 passed
+[G] 14/14 passed
+[H] 7/7 passed
+[I] 1/2 passed
+
+=== api.mjs
+PASS [J] bad blueprint (create) ΓåÆ 400 JSON error, no stack ΓÇö 400 {"error":{"code":"bad_request","message":"Please fix the highlighted problems before publishing.","details":["unsupported schemaVersion","world size mismatch","
+PASS [J] bad blueprint (draft) ΓåÆ 400 JSON error, no stack ΓÇö 400 {"error":{"code":"bad_request","message":"This draft could not be saved.","details":["unsupported schemaVersion","world size mismatch","components must be an ar
+PASS [J] oversized body ΓåÆ 400 JSON error, no stack ΓÇö 400 {"error":{"code":"bad_request","message":"Request body is too large."}}
+PASS [J] non-JSON body ΓåÆ 400 JSON error, no stack ΓÇö 400 {"error":{"code":"bad_request","message":"Request body must be valid JSON."}}
+PASS [J] unknown feed sort ΓåÆ 400 JSON error, no stack ΓÇö 400 {"error":{"code":"bad_request","message":"sort must be featured, new or trending."}}
+PASS [J] bad feed cursor ΓåÆ 400 JSON error, no stack ΓÇö 400 {"error":{"code":"bad_request","message":"Invalid cursor."}}
+PASS [J] bad challenge id ΓåÆ 400 JSON error, no stack ΓÇö 400 {"error":{"code":"bad_request","message":"Invalid challenge id."}}
+PASS [J] bad id on attempt ΓåÆ 400 JSON error, no stack ΓÇö 400 {"error":{"code":"bad_request","message":"Invalid challenge id."}}
+PASS [J] solution exceeding inventory ΓåÆ 400 JSON error, no stack ΓÇö 400 {"error":{"code":"bad_request","message":"That machine is not a valid solution for this challenge.","details":["too many magnet parts for this challenge"]}}
+PASS [J] attempt with bad clientResult ΓåÆ 400 JSON error, no stack ΓÇö 400 {"error":{"code":"bad_request","message":"clientResult must be a known simulation result."}}
+PASS [J] unknown leaderboard ΓåÆ 400 JSON error, no stack ΓÇö 400 {"error":{"code":"bad_request","message":"Unknown leaderboard scope or metric."}}
+PASS [J] bad moderate action ΓåÆ 400 JSON error, no stack ΓÇö 400 {"error":{"code":"bad_request","message":"action must be hide, feature or unfeature."}}
+PASS [J] array body ΓåÆ 400 JSON error, no stack ΓÇö 400 {"error":{"code":"bad_request","message":"Draft must be a JSON object."}}
+PASS [J] unknown API route ΓåÆ 404 JSON ΓÇö 404 {"error":{"code":"not_found","message":"Unknown API route."}}
+[J] 14/14 passed
+
+=== responsive.mjs
+PASS [K] 1672x941 play: no horizontal overflow ΓÇö scrollWidth-innerWidth=0
+PASS [K] 1672x941 play: canvas visible, aspect Γëê 2.667 ΓÇö 1024x384 aspect 2.667
+PASS [K] 1672x941 build: no horizontal overflow ΓÇö scrollWidth-innerWidth=0
+PASS [K] 1672x941 build: canvas visible, aspect Γëê 2.667 ΓÇö 1024x384 aspect 2.667
+PASS [K] 1672x941 daily: no horizontal overflow ΓÇö scrollWidth-innerWidth=0
+PASS [K] 1672x941 leaderboard: no horizontal overflow ΓÇö scrollWidth-innerWidth=0
+PASS [K] 1366x768 play: no horizontal overflow ΓÇö scrollWidth-innerWidth=0
+PASS [K] 1366x768 play: canvas visible, aspect Γëê 2.667 ΓÇö 824x309 aspect 2.667
+PASS [K] 1366x768 build: no horizontal overflow ΓÇö scrollWidth-innerWidth=0
+PASS [K] 1366x768 build: canvas visible, aspect Γëê 2.667 ΓÇö 824x309 aspect 2.667
+PASS [K] 1366x768 daily: no horizontal overflow ΓÇö scrollWidth-innerWidth=0
+PASS [K] 1366x768 leaderboard: no horizontal overflow ΓÇö scrollWidth-innerWidth=0
+PASS [K] 1024x768 play: no horizontal overflow ΓÇö scrollWidth-innerWidth=0
+PASS [K] 1024x768 play: canvas visible, aspect Γëê 2.667 ΓÇö 702x263 aspect 2.669
+PASS [K] 1024x768 build: no horizontal overflow ΓÇö scrollWidth-innerWidth=0
+PASS [K] 1024x768 build: canvas visible, aspect Γëê 2.667 ΓÇö 702x263 aspect 2.669
+PASS [K] 1024x768 daily: no horizontal overflow ΓÇö scrollWidth-innerWidth=0
+PASS [K] 1024x768 leaderboard: no horizontal overflow ΓÇö scrollWidth-innerWidth=0
+!!! responsive.mjs exited with 4294967295
+
+=== a11y.mjs
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5190/?as=carol
+Call log:
+  - navigating to "http://localhost:5190/?as=carol", waiting until "load"
+
+    at openAs (C:\Users\ansonjosephmtc\Desktop\Rube Relay\tests\e2e\lib.mjs:35:14)
+    at async file:///C:/Users/ansonjosephmtc/Desktop/Rube%20Relay/tests/e2e/a11y.mjs:31:31 {
+  log: [
+    '  - navigating to "http://localhost:5190/?as=carol", waiting until "load"'
+  ],
+  name: 'Error'
+}
+
+Node.js v26.14.0
+!!! a11y.mjs exited with 1
+
+=== audio.mjs
+FAIL [AUDIO] audio suite ran ΓÇö page.waitForSelector: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for locator('.rr-board-host canvas') to be visible[22m
+
+[AUDIO] 0/1 passed
+
+=== Summary
+AUDIO: 0/1  FAILED: audio suite ran
+B: 9/9
+C: 25/25
+D: 8/8
+E: 3/3
+F: 19/19
+G: 14/14
+H: 7/7
+I: 1/2  FAILED: logged out
+J: 14/14
+TOTAL: 100 passed, 2 failed

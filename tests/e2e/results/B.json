@@ -1,0 +1,51 @@
+{
+  "section": "B",
+  "checks": [
+    {
+      "name": "tutorial tour appears on first visit",
+      "pass": true,
+      "evidence": "1 / 5 Welcome to Rube Relay!"
+    },
+    {
+      "name": "tutorial dismissed",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "daily title shown",
+      "pass": true,
+      "evidence": "Opposites Attract"
+    },
+    {
+      "name": "stage kind says Today’s Challenge",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "Run visible",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "palette visible",
+      "pass": true,
+      "evidence": "9 tiles"
+    },
+    {
+      "name": "objective/description reachable (Daily tab shows description)",
+      "pass": true,
+      "evidence": "The ball rolls off the shelf and lands just short. Hang a magnet over the basket to pull it in."
+    },
+    {
+      "name": "tutorial stays dismissed after reload",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "no console errors / page errors during session",
+      "pass": true,
+      "evidence": "none"
+    }
+  ],
+  "errors": []
+}

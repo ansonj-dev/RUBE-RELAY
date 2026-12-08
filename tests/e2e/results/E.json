@@ -1,0 +1,21 @@
+{
+  "section": "E",
+  "checks": [
+    {
+      "name": "failure shows friendly reason",
+      "pass": true,
+      "evidence": "So close!The ball got stuck and stopped moving. Tweak your parts and run it again.Attempt recorded. 3 attempts so far.Try againNext challeng"
+    },
+    {
+      "name": "Retry (\"Try again\") offered",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "attempt recorded on server",
+      "pass": true,
+      "evidence": "3→4; \"Attempt recorded. 3 attempts so far.\""
+    }
+  ],
+  "errors": []
+}

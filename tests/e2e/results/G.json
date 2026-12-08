@@ -1,0 +1,25 @@
+{
+  "section": "G",
+  "checks": [
+    {
+      "name": "second user",
+      "pass": false,
+      "evidence": "threw: page.waitForSelector: Timeout 30000ms exceeded."
+    },
+    {
+      "name": "no unexpected console/page errors for alice",
+      "pass": false,
+      "evidence": "console: Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "name": "no unexpected console/page errors for bob",
+      "pass": true,
+      "evidence": "none"
+    },
+    {
+      "name": "no unexpected console/page errors for mod",
+      "pass": true,
+      "evidence": "none"
+    }
+  ]
+}

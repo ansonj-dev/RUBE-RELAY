@@ -1,0 +1,75 @@
+{
+  "section": "J",
+  "checks": [
+    {
+      "name": "bad blueprint (create) → 400 JSON error, no stack",
+      "pass": true,
+      "evidence": "400 {\"error\":{\"code\":\"bad_request\",\"message\":\"Please fix the highlighted problems before publishing.\",\"details\":[\"unsupported schemaVersion\",\"world size mismatch\",\""
+    },
+    {
+      "name": "bad blueprint (draft) → 400 JSON error, no stack",
+      "pass": true,
+      "evidence": "400 {\"error\":{\"code\":\"bad_request\",\"message\":\"This draft could not be saved.\",\"details\":[\"unsupported schemaVersion\",\"world size mismatch\",\"components must be an ar"
+    },
+    {
+      "name": "oversized body → 400 JSON error, no stack",
+      "pass": true,
+      "evidence": "400 {\"error\":{\"code\":\"bad_request\",\"message\":\"Request body is too large.\"}}"
+    },
+    {
+      "name": "non-JSON body → 400 JSON error, no stack",
+      "pass": true,
+      "evidence": "400 {\"error\":{\"code\":\"bad_request\",\"message\":\"Request body must be valid JSON.\"}}"
+    },
+    {
+      "name": "unknown feed sort → 400 JSON error, no stack",
+      "pass": true,
+      "evidence": "400 {\"error\":{\"code\":\"bad_request\",\"message\":\"sort must be featured, new or trending.\"}}"
+    },
+    {
+      "name": "bad feed cursor → 400 JSON error, no stack",
+      "pass": true,
+      "evidence": "400 {\"error\":{\"code\":\"bad_request\",\"message\":\"Invalid cursor.\"}}"
+    },
+    {
+      "name": "bad challenge id → 400 JSON error, no stack",
+      "pass": true,
+      "evidence": "400 {\"error\":{\"code\":\"bad_request\",\"message\":\"Invalid challenge id.\"}}"
+    },
+    {
+      "name": "bad id on attempt → 400 JSON error, no stack",
+      "pass": true,
+      "evidence": "400 {\"error\":{\"code\":\"bad_request\",\"message\":\"Invalid challenge id.\"}}"
+    },
+    {
+      "name": "solution exceeding inventory → 400 JSON error, no stack",
+      "pass": true,
+      "evidence": "400 {\"error\":{\"code\":\"bad_request\",\"message\":\"That machine is not a valid solution for this challenge.\",\"details\":[\"too many magnet parts for this challenge\"]}}"
+    },
+    {
+      "name": "attempt with bad clientResult → 400 JSON error, no stack",
+      "pass": true,
+      "evidence": "400 {\"error\":{\"code\":\"bad_request\",\"message\":\"clientResult must be a known simulation result.\"}}"
+    },
+    {
+      "name": "unknown leaderboard → 400 JSON error, no stack",
+      "pass": true,
+      "evidence": "400 {\"error\":{\"code\":\"bad_request\",\"message\":\"Unknown leaderboard scope or metric.\"}}"
+    },
+    {
+      "name": "bad moderate action → 400 JSON error, no stack",
+      "pass": true,
+      "evidence": "400 {\"error\":{\"code\":\"bad_request\",\"message\":\"action must be hide, feature or unfeature.\"}}"
+    },
+    {
+      "name": "array body → 400 JSON error, no stack",
+      "pass": true,
+      "evidence": "400 {\"error\":{\"code\":\"bad_request\",\"message\":\"Draft must be a JSON object.\"}}"
+    },
+    {
+      "name": "unknown API route → 404 JSON",
+      "pass": true,
+      "evidence": "404 {\"error\":{\"code\":\"not_found\",\"message\":\"Unknown API route.\"}}"
+    }
+  ]
+}

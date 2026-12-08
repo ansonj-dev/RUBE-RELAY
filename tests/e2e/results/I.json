@@ -1,0 +1,15 @@
+{
+  "section": "I",
+  "checks": [
+    {
+      "name": "app bar shows Logged out",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "logged out",
+      "pass": false,
+      "evidence": "threw: page.waitForSelector: Timeout 30000ms exceeded."
+    }
+  ]
+}

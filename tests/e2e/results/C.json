@@ -1,0 +1,131 @@
+{
+  "section": "C",
+  "checks": [
+    {
+      "name": "palette click arms part (aria-pressed)",
+      "pass": true,
+      "evidence": "aria-pressed=true"
+    },
+    {
+      "name": "aria-live announces armed part",
+      "pass": true,
+      "evidence": "Ramp selected. Tap or click the grid to place it."
+    },
+    {
+      "name": "tap places ramp at clicked point",
+      "pass": true,
+      "evidence": "[{\"id\":\"p1\",\"type\":\"ramp\",\"x\":0.83333,\"y\":0.22222,\"rotation\":0}]"
+    },
+    {
+      "name": "aria-live updates on placement",
+      "pass": true,
+      "evidence": "Ramp placed"
+    },
+    {
+      "name": "undo/redo buttons",
+      "pass": true,
+      "evidence": "after undo 0, after redo 1"
+    },
+    {
+      "name": "undo/redo keyboard (Ctrl+Z / Ctrl+Shift+Z)",
+      "pass": true,
+      "evidence": "after Ctrl+Z 0, after Ctrl+Shift+Z 1"
+    },
+    {
+      "name": "drag moves a placed part",
+      "pass": true,
+      "evidence": "{\"id\":\"p1\",\"type\":\"ramp\",\"x\":0.79167,\"y\":0.28889,\"rotation\":0}"
+    },
+    {
+      "name": "selecting shows part tools",
+      "pass": true,
+      "evidence": "Ramp"
+    },
+    {
+      "name": "rotate via buttons and R / Shift+R (15° steps)",
+      "pass": true,
+      "evidence": "15,30,15,0"
+    },
+    {
+      "name": "resize via Longer/Shorter buttons",
+      "pass": true,
+      "evidence": "220,200"
+    },
+    {
+      "name": "flip hidden for ramp",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "arrow key nudges 10 units",
+      "pass": true,
+      "evidence": "0.79167→0.78334"
+    },
+    {
+      "name": "delete via button and Delete key",
+      "pass": true,
+      "evidence": "0,0, restored 1"
+    },
+    {
+      "name": "drag from palette onto board places part",
+      "pass": true,
+      "evidence": "{\"id\":\"p2\",\"type\":\"magnet\",\"x\":0.83333,\"y\":0.66667,\"rotation\":0}"
+    },
+    {
+      "name": "flip via F key and Flip button",
+      "pass": true,
+      "evidence": "attract→repel→attract"
+    },
+    {
+      "name": "used-up part tile disabled with count",
+      "pass": true,
+      "evidence": "Ramp, 0 of 1 left"
+    },
+    {
+      "name": "unavailable part disabled",
+      "pass": true,
+      "evidence": "Bumper, not available in this challenge"
+    },
+    {
+      "name": "budget text",
+      "pass": true,
+      "evidence": "Parts left 0 / 2"
+    },
+    {
+      "name": "placing over another part is rejected with message",
+      "pass": true,
+      "evidence": "Overlaps the ramp"
+    },
+    {
+      "name": "Run shows result overlay",
+      "pass": true,
+      "evidence": "So close! "
+    },
+    {
+      "name": "Reset restores pre-run parts exactly",
+      "pass": true,
+      "evidence": "[{\"id\":\"p1\",\"type\":\"ramp\",\"x\":0.79167,\"y\":0.28889,\"rotation\":0,\"config\":{\"length\":200}}]"
+    },
+    {
+      "name": "result hidden after reset",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "palette locked after run finished (until reset)",
+      "pass": true,
+      "evidence": "magnet tile disabled during finished state: true"
+    },
+    {
+      "name": "Fast toggles aria-pressed",
+      "pass": true,
+      "evidence": "true/false"
+    },
+    {
+      "name": "outcome identical with Fast on/off",
+      "pass": true,
+      "evidence": "off: \"So close!\" | on: \"So close!\" (fast wall 10293ms)"
+    }
+  ],
+  "errors": []
+}

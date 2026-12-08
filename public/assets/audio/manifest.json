@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "note": "Sounds marked available load from this folder; others use the procedural placeholder in src/client/audio/synth.ts. Slice fields (seconds) are applied once at load: offset/duration trim, fadeIn/fadeOut, normalizeDb peak-normalise, loopCrossfade bakes a seamless loop, rate is the playback rate. Sources and licences: docs/ASSET_CREDITS.md.",
+  "sounds": [
+    { "id": "ui_click", "file": "ui_click.ogg", "loop": false, "available": false },
+    { "id": "part_pickup", "file": "part_pickup.ogg", "loop": false, "available": false },
+    {
+      "id": "part_place",
+      "file": "sfx/part-placement.mp3",
+      "available": true,
+      "comment": "The 6 s file is a series of clacks; this is the double clack at 0.56 s + 0.71 s.",
+      "offset": 0.54, "duration": 0.4, "fadeIn": 0.003, "fadeOut": 0.08, "normalizeDb": -3
+    },
+    { "id": "part_remove", "file": "part_remove.ogg", "loop": false, "available": false },
+    {
+      "id": "run_start",
+      "file": "sfx/chain-reaction.mp3",
+      "available": true,
+      "comment": "Machine start. Faded out early if the run ends or is reset.",
+      "offset": 0, "duration": 2.85, "fadeOut": 0.15, "normalizeDb": -3
+    },
+    {
+      "id": "ball_roll_loop",
+      "file": "sfx/rolling-ball.mp3",
+      "loop": true,
+      "available": true,
+      "comment": "Steady rolling texture 0.05-2.25 s, baked into a seamless 1.95 s loop.",
+      "offset": 0.05, "duration": 2.2, "loopCrossfade": 0.25, "normalizeDb": -6
+    },
+    { "id": "wood_impact", "file": "wood_impact.ogg", "loop": false, "available": false },
+    { "id": "metal_impact", "file": "metal_impact.ogg", "loop": false, "available": false },
+    {
+      "id": "bumper_boing",
+      "file": "sfx/bumper-bounce.mp3",
+      "available": true,
+      "comment": "The file has 1.39 s of leading silence; the bounce is 1.37-1.79 s.",
+      "offset": 1.37, "duration": 0.42, "fadeIn": 0.003, "fadeOut": 0.06, "normalizeDb": -3
+    },
+    {
+      "id": "fan_activate",
+      "file": "sfx/gear-fan-activation.mp3",
+      "available": true,
+      "comment": "Whir swell when the ball enters a fan's airflow.",
+      "offset": 0, "duration": 1.9, "fadeIn": 0.01, "fadeOut": 0.15, "normalizeDb": -6
+    },
+    {
+      "id": "gear_activate",
+      "file": "sfx/gear-fan-activation.mp3",
+      "available": true,
+      "comment": "Same source, shorter and faster for a quick gear spin-up on contact.",
+      "offset": 0.25, "duration": 0.9, "fadeIn": 0.02, "fadeOut": 0.2, "normalizeDb": -6, "rate": 1.2
+    },
+    { "id": "fan_loop", "file": "fan_loop.ogg", "loop": true, "available": false },
+    { "id": "gear_loop", "file": "gear_loop.ogg", "loop": true, "available": false },
+    { "id": "conveyor_loop", "file": "conveyor_loop.ogg", "loop": true, "available": false },
+    { "id": "magnet_hum_loop", "file": "magnet_hum_loop.ogg", "loop": true, "available": false },
+    {
+      "id": "target_success",
+      "file": "sfx/victory-jingle.mp3",
+      "available": true,
+      "offset": 0, "duration": 1.0, "fadeOut": 0.08, "normalizeDb": -3
+    },
+    {
+      "id": "run_fail",
+      "file": "sfx/fail-reset.mp3",
+      "available": true,
+      "comment": "Unsuccessful run. Audible part is 0-1.0 s.",
+      "offset": 0, "duration": 1.2, "fadeOut": 0.2, "normalizeDb": -4
+    },
+    { "id": "challenge_publish", "file": "challenge_publish.ogg", "loop": false, "available": false }
+  ],
+  "music": [
+    {
+      "id": "main",
+      "file": "music/main-gameplay-theme.mp3",
+      "available": true,
+      "comment": "105 s; ends at full level, so the next pass starts at 102 s with a 3 s crossfade.",
+      "loopAt": 102, "crossfade": 3
+    },
+    {
+      "id": "build",
+      "file": "music/build-mode-draft.mp3",
+      "available": true,
+      "comment": "105 s; fades out from ~101.5 s. Set available to false to fall back to the main theme.",
+      "loopAt": 100.5, "crossfade": 3
+    },
+    {
+      "id": "daily",
+      "file": "music/daily-challenge-theme.mp3",
+      "available": true,
+      "comment": "Copy of 'Daily Challenge instrumental.mp3' (75 s); fades out from ~72 s.",
+      "loopAt": 70.5, "crossfade": 3
+    }
+  ]
+}

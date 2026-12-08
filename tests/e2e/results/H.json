@@ -1,0 +1,10 @@
+{
+  "section": "H",
+  "checks": [
+    {
+      "name": "moderation",
+      "pass": false,
+      "evidence": "threw: page.waitForSelector: Timeout 30000ms exceeded."
+    }
+  ]
+}

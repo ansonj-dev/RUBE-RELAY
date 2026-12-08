@@ -1,0 +1,47 @@
+/* RUBE RELAY design tokens (owned by lead). See design/02_VISUAL_DESIGN_SYSTEM.md */
+:root {
+  --rr-bg: #0b1428;
+  --rr-bg-deep: #070e1e;
+  --rr-panel: #172744;
+  --rr-panel-raised: #21385e;
+  --rr-panel-hover: #29446f;
+  --rr-border: #35527d;
+  --rr-border-soft: rgba(83, 122, 178, 0.45);
+  --rr-blue: #1769b4;
+  --rr-board: #1675c5;
+  --rr-board-deep: #0f5aa3;
+  --rr-grid: rgba(255, 255, 255, 0.12);
+  --rr-cyan: #48e4d2;
+  --rr-cyan-glow: rgba(72, 228, 210, 0.45);
+  --rr-orange: #ffa928;
+  --rr-yellow: #ffd34d;
+  --rr-wood: #c98232;
+  --rr-wood-light: #f0b65e;
+  --rr-wood-dark: #7a4317;
+  --rr-red: #f0444d;
+  --rr-green: #44d878;
+  --rr-green-dark: #1f9c4d;
+  --rr-text: #f4f7ff;
+  --rr-muted: #b8c7dd;
+  --rr-faint: #8296b5;
+
+  --rr-radius-lg: 18px;
+  --rr-radius: 14px;
+  --rr-radius-sm: 10px;
+  --rr-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+  --rr-shadow-soft: 0 4px 14px rgba(0, 0, 0, 0.25);
+  --rr-focus: 0 0 0 3px var(--rr-bg), 0 0 0 5px var(--rr-cyan);
+
+  --rr-font: 'Nunito', 'Segoe UI Variable Display', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial,
+    sans-serif;
+  --rr-font-display: 'Arial Rounded MT Bold', 'Nunito', 'Segoe UI Black', 'Segoe UI', system-ui, sans-serif;
+
+  --rr-touch: 44px;
+  --rr-gap: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --rr-motion: 0;
+  }
+}

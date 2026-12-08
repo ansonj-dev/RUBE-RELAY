@@ -1,0 +1,46 @@
+{
+  "section": "D",
+  "checks": [
+    {
+      "name": "solution part placed",
+      "pass": true,
+      "evidence": "[{\"id\":\"p4\",\"type\":\"magnet\",\"x\":0.64167,\"y\":0.44444,\"rotation\":0}]"
+    },
+    {
+      "name": "success overlay",
+      "pass": true,
+      "evidence": "Machine complete! 5.42s"
+    },
+    {
+      "name": "server-verified time",
+      "pass": true,
+      "evidence": "Verified: 5.42s · New personal best! · Rank #1"
+    },
+    {
+      "name": "stats update in header (plays)",
+      "pass": true,
+      "evidence": "By Rube Relay•4 playsBest 5.42s"
+    },
+    {
+      "name": "clear rate shown (\"Cleared in X% of attempts\")",
+      "pass": true,
+      "evidence": "Cleared in 25% of attempts25% clear"
+    },
+    {
+      "name": "app bar \"clears today\" updates after a verified clear",
+      "pass": true,
+      "evidence": "0 machines1 clear today"
+    },
+    {
+      "name": "server stats show clear",
+      "pass": true,
+      "evidence": "{\"attempts\":4,\"clears\":1,\"players\":1,\"bestMs\":5425}"
+    },
+    {
+      "name": "refresh keeps placed parts",
+      "pass": true,
+      "evidence": "[{\"id\":\"p4\",\"type\":\"magnet\",\"x\":0.64167,\"y\":0.44444,\"rotation\":0}] Parts left 1 / 2"
+    }
+  ],
+  "errors": []
+}

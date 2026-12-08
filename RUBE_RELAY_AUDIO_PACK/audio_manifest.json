@@ -1,0 +1,88 @@
+{
+  "pack_name": "Rube Relay Audio Pack",
+  "asset_count": 9,
+  "note": "Daily Challenge draft is not included; it was not among the uploaded files.",
+  "assets": [
+    {
+      "file": "music/main-gameplay-theme.mp3",
+      "source_filename": "Main Gameplay Theme.mp3",
+      "duration_seconds": 105.0,
+      "channels": 2,
+      "sample_rate_hz": 48000,
+      "size_bytes": 2538322,
+      "sha256": "7d348626ffe64cd2eaf110bc52fed943cde5460aea9583574bc1a15d0af7214c"
+    },
+    {
+      "file": "music/build-mode-draft.mp3",
+      "source_filename": "Build Mode Draft.mp3",
+      "duration_seconds": 105.0,
+      "channels": 2,
+      "sample_rate_hz": 48000,
+      "size_bytes": 2538322,
+      "sha256": "93a0c2bb2e49af37752ecd6bafe6cef79832a146cda1615dc22deeb508ffa64c"
+    },
+    {
+      "file": "effects/gear-fan-activation.mp3",
+      "source_filename": "Gear Fan Activation.mp3",
+      "duration_seconds": 2.0,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "size_bytes": 50187,
+      "sha256": "19f56a2700919a2ebfdcd3e83c560b2b6678fdb223069d39a58d137551d8b295"
+    },
+    {
+      "file": "effects/bumper-bounce.mp3",
+      "source_filename": "Bumper Bounce.mp3",
+      "duration_seconds": 2.0,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "size_bytes": 50187,
+      "sha256": "b87b18b7cb083e5f14a3fc6bdd02df46fa68f951ae90e43c37c422e68b6bd949"
+    },
+    {
+      "file": "effects/rolling-ball.mp3",
+      "source_filename": "Rolling Ball.mp3",
+      "duration_seconds": 3.0,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "size_bytes": 66070,
+      "sha256": "a193ea5f50963c6d4121007751717f135dd1b2e52b2255591779dc4a78c938eb"
+    },
+    {
+      "file": "effects/chain-reaction.mp3",
+      "source_filename": "Chain Reaction.mp3",
+      "duration_seconds": 3.0,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "size_bytes": 66070,
+      "sha256": "7344011dff4c51f485613461c24cea243c59bcdab0a0a11e5718a7332a15de90"
+    },
+    {
+      "file": "effects/part-placement.mp3",
+      "source_filename": "Part Placement.mp3",
+      "duration_seconds": 6.0,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "size_bytes": 114135,
+      "sha256": "7aa87cd21dbce56fd55e40ad942f50ef68af137fe5162349193eb440eaa87796"
+    },
+    {
+      "file": "effects/fail-reset.mp3",
+      "source_filename": "Fail Reset.mp3",
+      "duration_seconds": 2.0,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "size_bytes": 50187,
+      "sha256": "8d447cc86a6a2946882a3efd4d2b490389b9a02eb857ab0707aae04e42d76e9a"
+    },
+    {
+      "file": "effects/victory-jingle.mp3",
+      "source_filename": "Victory Jingle.mp3",
+      "duration_seconds": 1.0,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "size_bytes": 34305,
+      "sha256": "97fe8957ec931fc811a7086b363d0359ccf5e6072faa16bbabd43eebc0a6bd4b"
+    }
+  ]
+}
